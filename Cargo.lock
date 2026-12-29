@@ -3,11 +3,8 @@
 version = 4
 
 [[package]]
-name = "Deck"
+name = "bank"
 version = "0.1.0"
-dependencies = [
- "rand",
-]
 
 [[package]]
 name = "cfg-if"
@@ -36,6 +33,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "deck"
+version = "0.1.0"
+dependencies = [
+ "rand",
+]
+
+[[package]]
 name = "getrandom"
 version = "0.4.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -52,6 +56,13 @@ name = "libc"
 version = "0.2.192"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
+
+[[package]]
+name = "number_guessing"
+version = "0.1.0"
+dependencies = [
+ "rand",
+]
 
 [[package]]
 name = "r-efi"
